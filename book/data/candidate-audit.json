@@ -1,58 +1,66 @@
 {
   "schema_version": 1,
-  "issue": "2026-11",
-  "generated_at": "2026-11-02T09:30:00+08:00",
-  "method": "人工核验 5 个书目 / 版本，非自动全网扫描。保留渠道冲突，不将元数据直接当推荐。",
-  "scanned": 5,
+  "issue": "2026-12",
+  "generated_at": "2026-12-01T20:00:00+08:00",
+  "method": "定向人工核验三本，非全网穷尽扫描；仅一本入选，按用户新要求允许单本发布。",
+  "scanned": 3,
   "candidates": [
     {
-      "title": "Hyperscale",
+      "title": "Being You",
+      "subtitle": "A New Science of Consciousness",
       "authors": [
-        "Paris Marx"
+        "Anil Seth"
       ],
-      "isbn": "9798217048526",
-      "published": "2026-10-20",
+      "published": "2021-10-19",
+      "publisher": "Dutton",
+      "pages": 352,
+      "isbn": "9781524742874",
       "score": 88,
-      "status": "recommend",
-      "origin": "editorial",
-      "collection": "new",
-      "themes": [
-        "AI、基础设施与权力"
-      ],
-      "reason": "Riverhead 核实版本和日期，作者已发布上市说明。Kirkus 独立书评讨论其地方调查和治理案例，同时将其定位为带有倡议立场的技术新闻作品。Cuyahoga County Public Library 的 OverDrive 目录列有已发行全书电子版及预约入口。",
-      "source_url": "https://www.penguinrandomhouse.com/books/797020/hyperscale-by-paris-marx/9798217048540/"
-    },
-    {
-      "title": "The Scout Mindset",
-      "authors": [
-        "Julia Galef"
-      ],
-      "isbn": "9780735217553",
-      "published": "2021-04-13",
-      "score": 87,
-      "status": "recommend",
-      "origin": "editorial",
+      "category": "意识、预测与自我",
+      "theme": "mind",
       "collection": "backlist",
-      "themes": [
-        "认知、决策与自我诚实"
+      "cover": "https://images3.penguinrandomhouse.com/cover/9781524742874",
+      "thesis": "知觉不是对外部世界的被动复制，而是大脑结合身体状态与感觉信号不断形成、校正的预测。连“我是一个稳定的自我”这样的直觉，也可以拆成多层机制来研究。",
+      "fit": "连接你的主动推理、心理学、AI 和哲学兴趣。9 月 Damasio 讨论意识的身体根基；Seth 更细致地推进到预测、知觉内容与自我体验。适合挑战“我感觉真实，所以事情必然如此”的直觉，而不是用来否认外部事实。",
+      "evidence": "Dutton 核实美国纸书和电子版日期、352 页与版本；Kobo 和 OverDrive 目录确认英文全书电子版。Kirkus 提供独立成书评述；心理学者 Lars-Gunnar Lundh 的 2026 年具名学术书评进一步提出对预测加工解释范围的批评。",
+      "caveat": "预测加工不是意识研究的最终定论。Lundh 认为本书重视体验的细节，却有把各种意识现象统一归结为预测加工的倾向。与 Damasio 有重叠；若你已熟悉主动推理，增量主要在意识现象与实验的连接。书评曾列 10 月 12 日，出版社与美国电子版均列 10 月 19 日，本页使用后者，不冒充全球首发日期。",
+      "sources": [
+        {
+          "label": "Dutton 官方版本与试读",
+          "url": "https://www.penguinrandomhouse.com/books/566315/being-you-by-anil-seth/9781524742881/"
+        },
+        {
+          "label": "Kirkus 独立书评",
+          "url": "https://www.kirkusreviews.com/book-reviews/anil-seth/being-you-conciousness/"
+        },
+        {
+          "label": "Lundh 学术书评：对预测加工的批评",
+          "url": "https://journals.lub.lu.se/jpor/article/view/29051"
+        }
       ],
-      "reason": "出版社提供正式电子版与原文试读；Kobo 核实美国版 EPUB、日期和 ISBN。British School of Coaching 有具名书评；Inside Higher Ed 的 Matt Reed 讨论方法时指出个人求真与组织权力之间的张力，提供可直接对照的批评。",
-      "source_url": "https://www.hachette.co.uk/titles/julia-galef/the-scout-mindset/9780349427638/"
-    },
-    {
-      "title": "Goodthink",
-      "authors": [
-        "Damon Centola"
-      ],
-      "isbn": "9780262054683",
-      "score": 78,
-      "status": "reject",
+      "ebook_access": {
+        "status": "available",
+        "published": "2021-10-19",
+        "checked_at": "2026-12-01",
+        "isbn": "9781524742881",
+        "language": "English",
+        "format": "EPUB 3 · Adobe DRM",
+        "note": "美国 Dutton 英文版。Kobo 可试读及付费购买；OverDrive 借阅需所列图书馆有效馆证，并可能排队。地区、账号与支付方式可能限制获取，未验证你的账号实际结账。试读不是全书。",
+        "links": [
+          {
+            "label": "Kobo 正版电子版 · 试读 / 购买",
+            "url": "https://www.kobo.com/us/en/ebook/being-you-4"
+          },
+          {
+            "label": "OverDrive 全书 · 持有效馆证借阅",
+            "url": "https://westchester.overdrive.com/media/6058831"
+          }
+        ]
+      },
+      "status": "recommend",
       "origin": "editorial",
-      "themes": [
-        "集体智能"
-      ],
-      "reason": "本次电子商店资料仍有预售冲突，独立成书评述不足；不沿用 10 月的未出版理由，也不凭发行日期自动转入推荐。",
-      "source_url": "https://mitpress.mit.edu/9780262054683/goodthink/"
+      "reason": "Dutton 核实美国纸书和电子版日期、352 页与版本；Kobo 和 OverDrive 目录确认英文全书电子版。Kirkus 提供独立成书评述；心理学者 Lars-Gunnar Lundh 的 2026 年具名学术书评进一步提出对预测加工解释范围的批评。",
+      "source_url": "https://www.penguinrandomhouse.com/books/566315/being-you-by-anil-seth/9781524742881/"
     },
     {
       "title": "Beautiful Particulars",
@@ -60,29 +68,29 @@
         "David Weinberger"
       ],
       "isbn": "9780262054867",
-      "score": 80,
+      "score": 75,
       "status": "reject",
       "origin": "editorial",
       "themes": [
-        "AI 与认识论"
+        "AI"
       ],
-      "reason": "11 月 3 日发行，晚于本次 11 月 2 日核验日。",
+      "reason": "已不因未出版淘汰；但本次资料仍以出版社、背书和作者访谈为主，独立成书证据不足。电子版页面还有预售快照冲突。",
       "source_url": "https://mitpress.mit.edu/9780262054867/beautiful-particulars/"
     },
     {
-      "title": "The Scout Mindset（Stream Readers 独立摘要版）",
+      "title": "Macro",
       "authors": [
-        "Stream Readers"
+        "Greg Kaplan"
       ],
-      "isbn": "9780374421441",
-      "score": 0,
+      "isbn": "9780393541670",
+      "score": 75,
       "status": "reject",
       "origin": "editorial",
       "themes": [
-        "版本排错"
+        "经济"
       ],
-      "reason": "检索发现同名独立摘要与原著混列；不使用摘要作为全书获取渠道。",
-      "source_url": "https://www.booksamillion.com/p/Scout-Mindset/Galef-Julia/L30156341"
+      "reason": "已有电子版销售入口，但本次未建立足够独立的成书评估；HANK 研究不能自动替整本书背书。",
+      "source_url": "https://www.vitalsource.com/products/macro-greg-kaplan-v9780393541687"
     }
   ]
 }

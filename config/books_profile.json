@@ -5,7 +5,7 @@
   "max_watchlist": 3,
   "recommend_threshold": 82,
   "watch_threshold": 70,
-  "minimum_recommendations_to_publish": 2,
+  "minimum_recommendations_to_publish": 1,
   "reading_policy": {
     "require_published": true,
     "require_verified_ebook": true,

@@ -59,7 +59,7 @@ def main() -> int:
     published = write_report(
         report,
         Path(args.output),
-        minimum_to_publish=int(profile.get("minimum_recommendations_to_publish", 2)),
+        minimum_to_publish=int(profile.get("minimum_recommendations_to_publish", 1)),
     )
     print(
         json.dumps(
