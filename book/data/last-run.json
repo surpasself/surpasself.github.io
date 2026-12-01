@@ -1,8 +1,9 @@
 {
-  "issue": "2026-12",
-  "generated_at": "2026-12-01T20:00:00+08:00",
-  "status": "editorial-verified",
-  "manual_candidates": 3,
-  "editorial_selected": 1,
-  "message": "12 月单本书单已编辑核验；状态不表示已经上线。"
+  "generated_at": "2026-12-01T16:46:07+00:00",
+  "status": "held_by_quality_gate",
+  "scanned": 8,
+  "qualified": 0,
+  "required": 1,
+  "unavailable": [],
+  "message": "本月合格书目不足，已保留上一期，避免为了更新而降低质量。"
 }

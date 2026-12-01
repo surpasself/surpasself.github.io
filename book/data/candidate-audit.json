@@ -1,96 +1,152 @@
 {
   "schema_version": 1,
   "issue": "2026-12",
-  "generated_at": "2026-12-01T20:00:00+08:00",
-  "method": "定向人工核验三本，非全网穷尽扫描；仅一本入选，按用户新要求允许单本发布。",
-  "scanned": 3,
+  "generated_at": "2026-12-01T16:46:07+00:00",
+  "scanned": 8,
   "candidates": [
     {
-      "title": "Being You",
-      "subtitle": "A New Science of Consciousness",
+      "title": "Delamor House Research, Volume I",
       "authors": [
-        "Anil Seth"
+        "Solana Anima Delamor",
+        "Lucian Emberhold Delamor",
+        "Trinity Augustine Delamor"
       ],
-      "published": "2021-10-19",
-      "publisher": "Dutton",
-      "pages": 352,
-      "isbn": "9781524742874",
-      "score": 88,
-      "category": "意识、预测与自我",
-      "theme": "mind",
-      "collection": "backlist",
-      "cover": "https://images3.penguinrandomhouse.com/cover/9781524742874",
-      "thesis": "知觉不是对外部世界的被动复制，而是大脑结合身体状态与感觉信号不断形成、校正的预测。连“我是一个稳定的自我”这样的直觉，也可以拆成多层机制来研究。",
-      "fit": "连接你的主动推理、心理学、AI 和哲学兴趣。9 月 Damasio 讨论意识的身体根基；Seth 更细致地推进到预测、知觉内容与自我体验。适合挑战“我感觉真实，所以事情必然如此”的直觉，而不是用来否认外部事实。",
-      "evidence": "Dutton 核实美国纸书和电子版日期、352 页与版本；Kobo 和 OverDrive 目录确认英文全书电子版。Kirkus 提供独立成书评述；心理学者 Lars-Gunnar Lundh 的 2026 年具名学术书评进一步提出对预测加工解释范围的批评。",
-      "caveat": "预测加工不是意识研究的最终定论。Lundh 认为本书重视体验的细节，却有把各种意识现象统一归结为预测加工的倾向。与 Damasio 有重叠；若你已熟悉主动推理，增量主要在意识现象与实验的连接。书评曾列 10 月 12 日，出版社与美国电子版均列 10 月 19 日，本页使用后者，不冒充全球首发日期。",
-      "sources": [
-        {
-          "label": "Dutton 官方版本与试读",
-          "url": "https://www.penguinrandomhouse.com/books/566315/being-you-by-anil-seth/9781524742881/"
-        },
-        {
-          "label": "Kirkus 独立书评",
-          "url": "https://www.kirkusreviews.com/book-reviews/anil-seth/being-you-conciousness/"
-        },
-        {
-          "label": "Lundh 学术书评：对预测加工的批评",
-          "url": "https://journals.lub.lu.se/jpor/article/view/29051"
-        }
+      "published": "2026-11-01",
+      "publisher": "Delamor Press",
+      "pages": 242,
+      "isbn": "9798143935754",
+      "score": 53,
+      "status": "reject",
+      "themes": [
+        "AI 与技术社会",
+        "系统、学习与复杂性",
+        "哲学、存在与关系"
       ],
-      "ebook_access": {
-        "status": "available",
-        "published": "2021-10-19",
-        "checked_at": "2026-12-01",
-        "isbn": "9781524742881",
-        "language": "English",
-        "format": "EPUB 3 · Adobe DRM",
-        "note": "美国 Dutton 英文版。Kobo 可试读及付费购买；OverDrive 借阅需所列图书馆有效馆证，并可能排队。地区、账号与支付方式可能限制获取，未验证你的账号实际结账。试读不是全书。",
-        "links": [
-          {
-            "label": "Kobo 正版电子版 · 试读 / 购买",
-            "url": "https://www.kobo.com/us/en/ebook/being-you-4"
-          },
-          {
-            "label": "OverDrive 全书 · 持有效馆证借阅",
-            "url": "https://westchester.overdrive.com/media/6058831"
-          }
-        ]
-      },
-      "status": "recommend",
-      "origin": "editorial",
-      "reason": "Dutton 核实美国纸书和电子版日期、352 页与版本；Kobo 和 OverDrive 目录确认英文全书电子版。Kirkus 提供独立成书评述；心理学者 Lars-Gunnar Lundh 的 2026 年具名学术书评进一步提出对预测加工解释范围的批评。",
-      "source_url": "https://www.penguinrandomhouse.com/books/566315/being-you-by-anil-seth/9781524742881/"
+      "reason": "出版社或内容来源尚未进入可信白名单，需要更多独立证据。",
+      "source_url": "https://openlibrary.org/works/OL46545707W"
     },
     {
-      "title": "Beautiful Particulars",
+      "title": "Human Still Wins",
       "authors": [
-        "David Weinberger"
+        "Kara Fox"
       ],
-      "isbn": "9780262054867",
-      "score": 75,
+      "published": "2026-08-09",
+      "publisher": "Independently published",
+      "pages": 242,
+      "isbn": "9798188933364",
+      "score": 44,
       "status": "reject",
-      "origin": "editorial",
       "themes": [
-        "AI"
+        "心理与自我改变",
+        "AI 与技术社会",
+        "系统、学习与复杂性"
       ],
-      "reason": "已不因未出版淘汰；但本次资料仍以出版社、背书和作者访谈为主，独立成书证据不足。电子版页面还有预售快照冲突。",
-      "source_url": "https://mitpress.mit.edu/9780262054867/beautiful-particulars/"
+      "reason": "出版社或内容来源尚未进入可信白名单，需要更多独立证据。",
+      "source_url": "https://openlibrary.org/works/OL45906278W"
     },
     {
-      "title": "Macro",
+      "title": "Unconsciously Conscious",
       "authors": [
-        "Greg Kaplan"
+        "Miles Crain"
       ],
-      "isbn": "9780393541670",
-      "score": 75,
+      "published": "2026-09-13",
+      "publisher": "Measured In Miles, LLC",
+      "pages": 204,
+      "isbn": "9798996170821",
+      "score": 38,
       "status": "reject",
-      "origin": "editorial",
       "themes": [
-        "经济"
+        "心理与自我改变",
+        "系统、学习与复杂性",
+        "哲学、存在与关系"
       ],
-      "reason": "已有电子版销售入口，但本次未建立足够独立的成书评估；HANK 研究不能自动替整本书背书。",
-      "source_url": "https://www.vitalsource.com/products/macro-greg-kaplan-v9780393541687"
+      "reason": "出版社或内容来源尚未进入可信白名单，需要更多独立证据。",
+      "source_url": "https://openlibrary.org/works/OL46056418W"
+    },
+    {
+      "title": "Man's Urge To Go Nowhere",
+      "authors": [
+        "Miles Crain"
+      ],
+      "published": "2026-09-13",
+      "publisher": "Measured In Miles, LLC",
+      "pages": 204,
+      "isbn": "9798996170852",
+      "score": 34,
+      "status": "reject",
+      "themes": [
+        "哲学、存在与关系"
+      ],
+      "reason": "出版社或内容来源尚未进入可信白名单，需要更多独立证据。",
+      "source_url": "https://openlibrary.org/works/OL46056420W"
+    },
+    {
+      "title": "Stop Reason",
+      "authors": [
+        "Ravi Vale"
+      ],
+      "published": "2026-07-15",
+      "publisher": "Greenlit Books",
+      "pages": 186,
+      "isbn": "9798187448371",
+      "score": 26,
+      "status": "reject",
+      "themes": [
+        "AI 与技术社会"
+      ],
+      "reason": "出版社或内容来源尚未进入可信白名单，需要更多独立证据。",
+      "source_url": "https://openlibrary.org/works/OL46020434W"
+    },
+    {
+      "title": "The Locked Room",
+      "authors": [
+        "Ravi Vale"
+      ],
+      "published": "2026-07-16",
+      "publisher": "Greenlit Books",
+      "pages": 136,
+      "isbn": "9798187596980",
+      "score": 23,
+      "status": "reject",
+      "themes": [
+        "AI 与技术社会"
+      ],
+      "reason": "出版社或内容来源尚未进入可信白名单，需要更多独立证据。",
+      "source_url": "https://openlibrary.org/works/OL46020386W"
+    },
+    {
+      "title": "El guardián del umbral",
+      "authors": [
+        "Santiago J. Isbert Perlender"
+      ],
+      "published": "2026-07-10",
+      "publisher": "Independently published",
+      "pages": 142,
+      "isbn": "9798180082688",
+      "score": 14,
+      "status": "reject",
+      "themes": [
+        "AI 与技术社会"
+      ],
+      "reason": "出版社或内容来源尚未进入可信白名单，需要更多独立证据。",
+      "source_url": "https://openlibrary.org/works/OL46043635W"
+    },
+    {
+      "title": "The Journal of Azeas",
+      "authors": [
+        "Paul Lorin Bechly"
+      ],
+      "published": "2026-10-01",
+      "publisher": "Azeas Consulting",
+      "pages": 38,
+      "isbn": "",
+      "score": 8,
+      "status": "reject",
+      "themes": [
+        "哲学、存在与关系"
+      ],
+      "reason": "出版社或内容来源尚未进入可信白名单，需要更多独立证据。",
+      "source_url": "https://openlibrary.org/works/OL42462186W"
     }
   ]
 }
