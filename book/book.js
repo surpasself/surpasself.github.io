@@ -310,7 +310,7 @@ function renderReport(report) {
   $("[data-selected-count]").textContent = String(report.selected_count ?? report.books.length);
   $("[data-scanned]").textContent = String(report.scanned ?? "—");
   $("[data-headline]").textContent = report.headline;
-  $("[data-editor-note]").textContent = report.issue === "2026-11" ? report.editor_note : "";
+  $("[data-editor-note]").textContent = report.issue >= "2026-11" ? report.editor_note : "";
   renderBooks(report);
   renderWatchlist(report.watchlist);
   renderRejected(report.rejected_summary);

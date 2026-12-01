@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-02T09:30:00+08:00",
+  "issue": "2026-12",
+  "generated_at": "2026-12-01T20:00:00+08:00",
   "status": "editorial-verified",
-  "issue": "2026-11",
-  "manual_candidates": 5,
-  "editorial_selected": 2,
-  "message": "11 月入选 Hyperscale 与 The Scout Mindset；已归档 10 月。通用选书说明移至 docs/book-selection-policy.md。此状态仅指本地编辑核验，不代表已上线。"
+  "manual_candidates": 3,
+  "editorial_selected": 1,
+  "message": "12 月单本书单已编辑核验；状态不表示已经上线。"
 }
